@@ -4,8 +4,8 @@ Public legal pages for TrueHeading products.
 
 ## Published pages
 
-- `/skyduty/` — SkyDuty legal center
-- `/skyduty/privacy/` — SkyDuty Privacy Policy
-- `/skyduty/terms/` — SkyDuty Terms of Use
+- `/nimbuslog/` — NimbusLog legal center
+- `/nimbuslog/privacy/` — NimbusLog Privacy Policy
+- `/nimbuslog/terms/` — NimbusLog Terms of Use
 
 This repository is intended for public legal hosting only.
