@@ -7,5 +7,8 @@ Public legal pages for TrueHeading products.
 - `/nimbuslog/` — NimbusLog legal center
 - `/nimbuslog/privacy/` — NimbusLog Privacy Policy
 - `/nimbuslog/terms/` — NimbusLog Terms of Use
+- `/pachango/` — PachanGo legal center
+- `/pachango/privacy/` — PachanGo Privacy Policy
+- `/pachango/terms/` — PachanGo Terms of Use
 
 This repository is intended for public legal hosting only.
