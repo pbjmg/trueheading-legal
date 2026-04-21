@@ -10,5 +10,6 @@ Public legal pages for TrueHeading products.
 - `/pachango/` — PachanGo legal center
 - `/pachango/privacy/` — PachanGo Privacy Policy
 - `/pachango/terms/` — PachanGo Terms of Use
+- `/pachango/account-deletion/` — PachanGo account deletion information
 
 This repository is intended for public legal hosting only.
