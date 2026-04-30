@@ -4,6 +4,9 @@ Public legal pages for TrueHeading products.
 
 ## Published pages
 
+- `/aerofuel/` — AeroFuel legal center
+- `/aerofuel/privacy/` — AeroFuel Privacy Policy
+- `/aerofuel/terms/` — AeroFuel Terms of Use
 - `/nimbuslog/` — NimbusLog legal center
 - `/nimbuslog/privacy/` — NimbusLog Privacy Policy
 - `/nimbuslog/terms/` — NimbusLog Terms of Use
